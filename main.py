@@ -9,8 +9,10 @@ no input, no randomness, no network — the same fixed line every run.
 import os
 
 ENTRY = (
-    "I read your three paragraphs twice, cried once, then my thumb "
-    "filed for emotional bankruptcy and settled the debt with a single k."
+    # The excuse: a full three-paragraph reply was written, then the
+    # phone autocorrected the sender's entire personality down to k.
+    "I wrote a three-paragraph reply, but my phone autocorrected "
+    "my entire personality down to k."
 )
 
 OUTPUT_PATH = "/output/entry.txt"

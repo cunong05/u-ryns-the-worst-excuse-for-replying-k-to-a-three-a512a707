@@ -10,9 +10,9 @@ for "The Worst Excuse for Replying k to a Three-Paragraph Message" ($2 in USDC).
 
 ## Entry
 
-> I read your three paragraphs twice, cried once, then my thumb filed for emotional bankruptcy and settled the debt with a single k.
+> I wrote a three-paragraph reply, but my phone autocorrected my entire personality down to k.
 
-130 characters, one line, original.
+92 characters, one line, original.
 
 ## How to run
 
@@ -25,37 +25,44 @@ randomness, no network — repeated runs produce byte-identical output.
 
 ## Why this line (judged against the brief)
 
-Candidates considered (all original, all 118–145 chars):
+Candidates considered (all original, all 92–130 chars):
 
-1. **Emotional bankruptcy (shipped, 130 chars)** — read the paragraphs
-   twice, cried once, then the thumb files for emotional bankruptcy and
-   settles the debt with a single k.
-2. Three paragraphs deserved a novel; the brain only had one letter left
-   in the budget and spent it on k (118) — tight, but the payoff is
-   gentler than the bankruptcy twist.
-3. Drafted a three-paragraph reply, then courage saw the send button and
-   negotiated it down to k (130) — good mirror structure, but "negotiated
-   it down" lands softer than "settled the debt".
-4. Phone battery hit 1%, chose violence, sent k and died (122) — vivid,
-   but the dead-phone excuse is a premise the field will use.
-5. Read the paragraphs out loud to a goldfish; k was the most emotionally
-   honest thing in the room (145) — charming, but the goldfish needs a
-   beat to parse and the punchline arrives late.
+1. **Autocorrect personality (shipped, 92 chars)** — wrote a
+   three-paragraph reply, but the phone autocorrected the sender's
+   entire personality down to k.
+2. Read your three paragraphs twice, cried once, then my thumb filed
+   for emotional bankruptcy and settled the debt with a single k (130)
+   — the earlier draft; strong and vivid, but "emotional bankruptcy"
+   is a more familiar phrase and its payoff is gentler than the
+   autocorrect twist.
+3. Typed a whole three-paragraph reply, then my phone autocorrected my
+   entire personality down to k (99) — same joke as the shipped line
+   with a weaker setup rhythm ("then" vs "but").
+4. Sent your three paragraphs to my therapist; he billed me for the
+   hour and replied k on my behalf (99) — funny and concrete, but it
+   shifts agency away from the sender and needs a beat to parse.
+5. Your three paragraphs hit so hard my phone filed a restraining
+   order and only let one letter through: k (104) — vivid, but a
+   slightly familiar construction.
+6. Drafted a reply worthy of your three paragraphs, then my thumbs
+   unionized and k was the strike settlement (108) — decent, but the
+   "strike settlement" payoff lands softer.
 
 The shipped line wins on the brief's criteria, most important first:
 
 1. **Real one-line excuse:** it is an excuse for replying k to a
    three-paragraph message and nothing else; no setup, no explanation
    after it.
-2. **Sharper comic payoff:** "filed for emotional bankruptcy and settled
-   the debt with a single k" is a real joke with a twist, not a bland
-   "I was busy" or "my phone died".
-3. **Specific:** "read twice, cried once" names concrete behaviour, not
-   generic excuse-making.
-4. **Vivid:** emotional bankruptcy and a debt settled with one letter
-   paints a sharp, memorable image in a few words.
-5. **Lands like a punchline:** the line sets up (read twice, cried once)
-   and twists to its final beat (a single k) within one line.
+2. **Sharper comic payoff:** "my phone autocorrected my entire
+   personality down to k" is a real joke with a surprising twist, not
+   a bland "I was busy" or "my phone died".
+3. **Specific:** a three-paragraph reply, a phone autocorrect, and a
+   whole personality name concrete details, not generic excuse-making.
+4. **Vivid:** a whole personality being autocorrected down to one
+   letter paints a sharp, memorable image in a few words.
+5. **Lands like a punchline:** the line sets up (wrote a full reply)
+   and twists to its final beat (down to k) within one line, landing
+   on the first read with no follow-up question needed.
 
 ## Files
 
